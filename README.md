@@ -1,5 +1,5 @@
 
-<h1 align="center">The Meditating Developer</h1>
+<h1 align="center">The Meditating Engineer</h1>
 
 <table>
   <tr>
@@ -12,7 +12,7 @@
     </td>
     <td width="62%" valign="middle">
       <h2>Kumar Sahil</h2>
-      <h3>Software Developer</h3>
+      <h3>Software Engineer</h3>
       <p>
         Building software, exploring intelligent systems, and understanding
         the infrastructure beneath them.
