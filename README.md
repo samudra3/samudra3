@@ -23,6 +23,14 @@
 
 ---
 
+---
+
+## Currently Exploring
+
+- Looking for opportunities to contribute to the **Kubernetes** open-source project.
+- Exploring Kubernetes architecture, internals, and cloud-native infrastructure.
+
+
 ## Technology Stack
 
 **Languages**
@@ -67,9 +75,8 @@ A JavaScript package published on npm.
 
 - **GitHub:** [github.com/samudra3](https://github.com/samudra3)
 - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/kumar-sahil-426a79394/)
-- **npm:** [npmjs.com/package/chat-point](https://www.npmjs.com/package/chat-point)
-- **Email:** [YOUR_EMAIL](mailto:YOUR_EMAIL)
-- **X:** [@YOUR_USERNAME](https://x.com/YOUR_USERNAME)
+- **Email:** [](contactkumarsahil8676@gmail.com)
+- **X:** [@KUMARSAHIL94739](https://x.com/KUMARSAHIL94739)
 
 ---
 
