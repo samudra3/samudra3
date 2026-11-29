@@ -75,7 +75,7 @@ A JavaScript package published on npm.
 
 - **GitHub:** [github.com/samudra3](https://github.com/samudra3)
 - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/kumar-sahil-426a79394/)
-- **Email:** (contactkumarsahil8676@gmail.com)
+- **Email:** contactkumarsahil8676@gmail.com
 - **X:** [@KUMARSAHIL94739](https://x.com/KUMARSAHIL94739)
 
 ---
